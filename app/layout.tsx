@@ -31,6 +31,8 @@ export default function RootLayout({
           <Link href="/users" className="text-blue-400 hover:text-blue-300">Kullanıcılar</Link>
           <Link href="/about" className="text-blue-400 hover:text-blue-300">Hakkında</Link>
           <Link href="/dashboard" className="text-blue-400 hover:text-blue-300">Dashboard</Link>
+          <Link href="/login" className="text-blue-400 hover:text-blue-300">Giriş Yap</Link>
+          <Link href="/register" className="text-blue-400 hover:text-blue-300">Kayıt Ol</Link>
         </nav>
         <main>
           {children}
