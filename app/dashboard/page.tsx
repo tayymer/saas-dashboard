@@ -35,9 +35,17 @@ export default function DashboardPage() {
         <p className="text-gray-400">Hoşgeldin, <span className="text-blue-400 font-bold">{user.name}</span></p>
         <p className="text-gray-400">{user.email}</p>
         <p className="text-gray-500 text-sm mt-2">Rol: {user.role}</p>
+        <a
+          href="/dashboard/words"
+          className="mt-4 flex items-center gap-2 px-4 py-3 bg-blue-800 hover:bg-blue-700 text-white rounded-lg transition-colors"
+        >
+          <span>📚</span>
+          <span className="font-semibold">Kelime Yönetimi</span>
+          <span className="text-blue-300 text-xs ml-auto">CEFR Etiketleme →</span>
+        </a>
         <button
           onClick={handleLogout}
-          className="mt-6 px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700"
+          className="mt-3 px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 w-full"
         >
           Çıkış Yap
         </button>
